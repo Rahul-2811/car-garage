@@ -1,0 +1,10 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+.gemini/
+.system_generated/
+walkthrough.md
+task.md
+implementation_plan.md
